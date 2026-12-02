@@ -1,0 +1,12 @@
+{
+  "name": "noise-garden",
+  "displayName": "Noise Garden",
+  "version": "1.0.0",
+  "type": "flythings",
+  "author": "houyunting",
+  "license": "GPL-3.0-or-later",
+  "description": "一只会被房间声音吓回壳里、沿途留下花园的像素蜗牛。",
+  "tags": ["ambient", "microphone", "snail", "garden"],
+  "minFirmware": "0.2.9",
+  "homepage": "https://github.com/houyunting1982/ulanzi-noise-garden"
+}
