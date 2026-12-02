@@ -43,6 +43,10 @@ export NOISE_GARDEN_LIB=/path/to/libzkgui.so
 
 `adb` must be available on `PATH`, or set `ADB=/path/to/adb`.
 
+### macOS release package (no Docker)
+
+Download the latest release, unzip it, and double-click `Start Noise Garden.command`. The package includes the prebuilt ARM library and all runtime resources; only Android Platform Tools (`adb`) is required. The launcher remembers the TC002 address after the first run.
+
 ## Notes
 
 - The current clock timezone is configured for US Pacific time in `NoiseGardenPage.cpp` (`PST8PDT,M3.2.0,M11.1.0`). Change that POSIX timezone string for another location.

@@ -12,7 +12,11 @@ test -f "$LIB"
 test -f "$UI"
 test -f "$CFG"
 
-"$ADB" connect "$TARGET"
+if ! "$ADB" connect "$TARGET"; then
+	"$ADB" kill-server || true
+	"$ADB" start-server
+	"$ADB" connect "$TARGET"
+fi
 "$ADB" -s "$TARGET" shell mkdir -p /tmp/ui
 "$ADB" -s "$TARGET" push "$LIB" /tmp/libzkgui.so
 "$ADB" -s "$TARGET" push "$UI" /tmp/ui/petAnimation.ftu
